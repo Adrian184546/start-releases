@@ -1,7 +1,7 @@
 {
-  "versionName": "1.0.42",
-  "versionCode": 43,
-  "notes": "Eliminada la previsualización de tráiler en miniaturas para una navegación más rápida y fluida.",
+  "versionName": "1.0.43",
+  "versionCode": 44,
+  "notes": "Rediseño minimalista de START: Inicio, Ficha de título y Reproductor más limpios manteniendo los colores originales.",
   "tvApkUrl": "https://raw.githubusercontent.com/Adrian184546/start-releases/main/START-Android-TV-1.0.0.apk",
   "phoneApkUrl": "https://raw.githubusercontent.com/Adrian184546/start-releases/main/START-Android-Phone-1.0.0.apk",
   "winSetupUrl": "https://github.com/Adrian184546/start-releases/releases/latest/download/START-Windows-Setup-1.0.0.exe"
