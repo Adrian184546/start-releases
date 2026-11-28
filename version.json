@@ -1,0 +1,8 @@
+{
+  "versionName": "1.0.41",
+  "versionCode": 42,
+  "notes": "Actualizaciones automáticas conectadas a GitHub, controles sin cápsulas, logo nítido animado y precarga rápida en RAM.",
+  "tvApkUrl": "https://github.com/Adrian184546/start-releases/releases/latest/download/START-Android-TV-1.0.0.apk",
+  "phoneApkUrl": "https://github.com/Adrian184546/start-releases/releases/latest/download/START-Android-Phone-1.0.0.apk",
+  "winSetupUrl": "https://github.com/Adrian184546/start-releases/releases/latest/download/START-Windows-Setup-1.0.0.exe"
+}
