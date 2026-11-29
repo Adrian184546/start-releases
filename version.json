@@ -1,7 +1,7 @@
 {
-  "versionName": "1.0.44",
-  "versionCode": 45,
-  "notes": "Nuevo logo minimalista en el ícono y pantalla de inicio, más rediseño completo sin cápsulas en Inicio, Perfiles, Ajustes y Reproductor.",
+  "versionName": "1.0.45",
+  "versionCode": 46,
+  "notes": "Íconos minimalistas exactos en el reproductor (10s, waveform, CC, servidores y pantalla completa).",
   "tvApkUrl": "https://raw.githubusercontent.com/Adrian184546/start-releases/main/START-Android-TV-1.0.0.apk",
   "phoneApkUrl": "https://raw.githubusercontent.com/Adrian184546/start-releases/main/START-Android-Phone-1.0.0.apk",
   "winSetupUrl": "https://github.com/Adrian184546/start-releases/releases/latest/download/START-Windows-Setup-1.0.0.exe"
