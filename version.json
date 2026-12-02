@@ -1,7 +1,7 @@
 {
-  "versionName": "1.0.65",
-  "versionCode": 66,
-  "notes": "Diseno de interaccion (IxD): atajos de teclado (/ buscar, C subtitulos, S servidores, N siguiente), menu contextual con pulsacion larga, gestos tactiles en movil (brillo, volumen y ±10s), memoria de servidores fallidos, efectos visuales premium y addons multi-idioma.",
+  "versionName": "1.0.66",
+  "versionCode": 67,
+  "notes": "Actualizacion del motor embebido en Android/TV (server.bundle.js) con todos los addons nuevos (MediaFusion, Ytztvio, ThePirateBay Catalog, HDHub) y Comet/TorrentsDB multi-idioma.",
   "tvApkUrl": "https://raw.githubusercontent.com/Adrian184546/start-releases/main/START-Android-TV-1.0.0.apk",
   "phoneApkUrl": "https://raw.githubusercontent.com/Adrian184546/start-releases/main/START-Android-Phone-1.0.0.apk",
   "winSetupUrl": "https://github.com/Adrian184546/start-releases/releases/latest/download/START-Windows-Setup-1.0.0.exe"
