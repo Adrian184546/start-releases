@@ -1,6 +1,6 @@
 {
-  "versionName": "1.0.58",
-  "versionCode": 59,
+  "versionName": "1.0.59",
+  "versionCode": 60,
   "notes": "Íconos minimalistas exactos en el reproductor (10s, waveform, CC, servidores y pantalla completa).",
   "tvApkUrl": "https://raw.githubusercontent.com/Adrian184546/start-releases/main/START-Android-TV-1.0.0.apk",
   "phoneApkUrl": "https://raw.githubusercontent.com/Adrian184546/start-releases/main/START-Android-Phone-1.0.0.apk",
