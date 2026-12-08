@@ -1,6 +1,6 @@
 {
-  "versionName": "1.0.68",
-  "versionCode": 69,
-  "notes": "START TV v1.0.68: pantalla de inicio ¿Quien esta viendo? con avatares SVG originales, reproduccion instantanea (Reproduciendo...), paso continuo al siguiente episodio sin cerrar el reproductor, escudo anti-adultos en fuentes y optimizacion GPU para TV.",
+  "versionName": "1.0.69",
+  "versionCode": 70,
+  "notes": "START TV v1.0.69: nuevo diseño en blanco y negro puro sin efectos ni animaciones (conservando color original en pósters, fondos y video), logo START tipográfico y reproductor nativo monocromo.",
   "tvApkUrl": "https://raw.githubusercontent.com/Adrian184546/start-releases/main/START-Android-TV-1.0.0.apk"
 }
