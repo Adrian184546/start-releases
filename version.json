@@ -1,6 +1,6 @@
 {
-  "versionName": "1.0.70",
-  "versionCode": 71,
-  "notes": "START TV v1.0.70: nuevo diseño en blanco y negro puro sin efectos ni animaciones (conservando color original en pósters, fondos y video), logo START tipográfico, reproductor nativo monocromo y corrección de actualización de interfaz.",
+  "versionName": "1.0.71",
+  "versionCode": 72,
+  "notes": "START TV v1.0.71: filas personalizadas 'Porque viste...', títulos similares y créditos interactivos en fichas, nueva búsqueda TV con teclado D-Pad por actor/director/género, selector de episodios y auto-play con cuenta regresiva en el reproductor, miniaturas Trickplay en la barra de tiempo, ajustes avanzados de subtítulos y canal 'Seguir viendo' + búsqueda global en el Launcher de Android TV.",
   "tvApkUrl": "https://raw.githubusercontent.com/Adrian184546/start-releases/main/START-Android-TV-1.0.0.apk"
 }
