@@ -1,6 +1,6 @@
 {
-  "versionName": "1.0.71",
-  "versionCode": 72,
-  "notes": "START TV v1.0.71: filas personalizadas 'Porque viste...', títulos similares y créditos interactivos en fichas, nueva búsqueda TV con teclado D-Pad por actor/director/género, selector de episodios y auto-play con cuenta regresiva en el reproductor, miniaturas Trickplay en la barra de tiempo, ajustes avanzados de subtítulos y canal 'Seguir viendo' + búsqueda global en el Launcher de Android TV.",
+  "versionName": "1.0.73",
+  "versionCode": 74,
+  "notes": "START TV v1.0.73: optimización de fluidez y caché para TV, diseño monocromático en inicio/perfiles/carga, banner a pantalla completa, barra superior degradada, selector de perfiles con subrayado y prioridad estricta de Audio/Subtítulos Español Latino con etiquetas por servidor.",
   "tvApkUrl": "https://raw.githubusercontent.com/Adrian184546/start-releases/main/START-Android-TV-1.0.0.apk"
 }
