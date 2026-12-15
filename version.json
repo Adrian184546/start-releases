@@ -1,6 +1,6 @@
 {
-  "versionName": "1.0.74",
-  "versionCode": 75,
-  "notes": "START TV v1.0.74: filtro estricto de temporada y episodio al reproducir series/animes, y corrección de congelamiento/cierre al adelantar en Smart TV (buffer adaptativo y eliminación de miniatura remota duplicada).",
+  "versionName": "1.0.75",
+  "versionCode": 76,
+  "notes": "START TV v1.0.75: corrección en el buscador de TV para abrir la ficha del contenido por encima del buscador al seleccionar un resultado.",
   "tvApkUrl": "https://raw.githubusercontent.com/Adrian184546/start-releases/main/START-Android-TV-1.0.0.apk"
 }
