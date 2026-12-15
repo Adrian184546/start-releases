@@ -1,6 +1,6 @@
 {
-  "versionName": "1.0.75",
-  "versionCode": 76,
-  "notes": "START TV v1.0.75: corrección en el buscador de TV para abrir la ficha del contenido por encima del buscador al seleccionar un resultado.",
+  "versionName": "1.0.76",
+  "versionCode": 77,
+  "notes": "START TV v1.0.76: inicio directo en la pantalla principal (sin selector de perfiles al abrir) y opción Perfiles agregada en Ajustes.",
   "tvApkUrl": "https://raw.githubusercontent.com/Adrian184546/start-releases/main/START-Android-TV-1.0.0.apk"
 }
